@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "items": [
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_N072_51_46.html",
-      "title": "Deutschland importierte im 1. Halbjahr 2026 gut 96 % weniger Waren aus Russland als im 1. Halbjahr 2021",
-      "firstSeenAt": "2026-10-21T10:10:37.757Z",
-      "lastSeenAt": "2026-10-30T11:24:29.765Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_375_441.html",
       "title": "Auftragseingang im Bauhauptgewerbe im August 2026: +23,0 % zum Vormonat",
       "firstSeenAt": "2026-10-23T10:05:17.932Z",
@@ -131,31 +125,31 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_48_p002.html",
       "title": "98 % der Feuerwerk-Importe im Jahr 2025 kamen aus China",
       "firstSeenAt": "2026-11-24T15:54:19.705Z",
-      "lastSeenAt": "2026-11-28T14:13:05.194Z"
+      "lastSeenAt": "2026-11-29T14:16:34.253Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
       "title": "Mehr als jedes dritte Unternehmen nutzt 2026 künstliche Intelligenz",
       "firstSeenAt": "2026-11-24T15:54:19.705Z",
-      "lastSeenAt": "2026-11-28T14:13:05.194Z"
+      "lastSeenAt": "2026-11-29T14:16:34.253Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_410_441.html",
       "title": "Auftragseingang im Bauhauptgewerbe im September 2026: -16,1 % zum Vormonat",
       "firstSeenAt": "2026-11-25T15:37:18.258Z",
-      "lastSeenAt": "2026-11-28T14:13:05.194Z"
+      "lastSeenAt": "2026-11-29T14:16:34.253Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html",
       "title": "Bruttoinlandsprodukt: Ausführliche Ergebnisse zur Wirtschaftsleistung im 3. Quartal 2026",
       "firstSeenAt": "2026-11-25T15:37:18.258Z",
-      "lastSeenAt": "2026-11-28T14:13:05.194Z"
+      "lastSeenAt": "2026-11-29T14:16:34.253Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
       "title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
       "firstSeenAt": "2026-11-26T15:18:49.824Z",
-      "lastSeenAt": "2026-11-28T14:13:05.194Z"
+      "lastSeenAt": "2026-11-29T14:16:34.253Z"
     }
   ]
 }
