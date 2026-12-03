@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T23:53:56.348Z",
-  "status": "degraded",
+  "generatedAt": "2026-12-03T05:03:29.375Z",
+  "status": "healthy",
   "countries": {
     "eu": [
       {
@@ -154,7 +154,7 @@
         {
           "code": "IT",
           "shortLabel": "IT",
-          "value": 0,
+          "value": 0.1,
           "period": "2026-Q3"
         },
         {
@@ -217,8 +217,8 @@
         {
           "code": "IT",
           "shortLabel": "IT",
-          "value": -0.2,
-          "period": "2026-Q2"
+          "value": 0.1,
+          "period": "2026-Q3"
         },
         {
           "code": "NL",
@@ -229,8 +229,8 @@
         {
           "code": "PL",
           "shortLabel": "PL",
-          "value": 0.7,
-          "period": "2026-Q2"
+          "value": 1.7,
+          "period": "2026-Q3"
         }
       ],
       "germany": {
@@ -238,7 +238,7 @@
         "period": "2026-Q3",
         "previousValue": 0,
         "previousPeriod": "2025-Q3",
-        "peerMedian": 0.15000000000000002,
+        "peerMedian": 0.25,
         "state": "mixed",
         "explanation": "2026-Q3: rose by 0.1% versus 2025-Q3. Eurostat flags the latest observation as \"p\", so the verdict stays mixed.",
         "rule": {
@@ -280,8 +280,8 @@
         {
           "code": "IT",
           "shortLabel": "IT",
-          "value": 113.416,
-          "period": "2026-Q2"
+          "value": 114.246,
+          "period": "2026-Q3"
         },
         {
           "code": "NL",
@@ -292,8 +292,8 @@
         {
           "code": "PL",
           "shortLabel": "PL",
-          "value": 145.313,
-          "period": "2026-Q2"
+          "value": 145.783,
+          "period": "2026-Q3"
         }
       ],
       "germany": {
@@ -515,25 +515,25 @@
           "code": "DE",
           "shortLabel": "DE",
           "value": 4.1,
-          "period": "2026-09"
+          "period": "2026-10"
         },
         {
           "code": "EU27_2020",
           "shortLabel": "EU",
           "value": 6.2,
-          "period": "2026-09"
+          "period": "2026-10"
         },
         {
           "code": "FR",
           "shortLabel": "FR",
-          "value": 8.5,
-          "period": "2026-09"
+          "value": 8.3,
+          "period": "2026-10"
         },
         {
           "code": "IT",
           "shortLabel": "IT",
-          "value": 6.3,
-          "period": "2026-09"
+          "value": 6.5,
+          "period": "2026-10"
         },
         {
           "code": "NL",
@@ -544,18 +544,18 @@
         {
           "code": "PL",
           "shortLabel": "PL",
-          "value": 3.4,
-          "period": "2026-09"
+          "value": 3.6,
+          "period": "2026-10"
         }
       ],
       "germany": {
         "value": 4.1,
-        "period": "2026-09",
+        "period": "2026-10",
         "previousValue": 3.8,
-        "previousPeriod": "2025-09",
-        "peerMedian": 6.25,
+        "previousPeriod": "2025-10",
+        "peerMedian": 6.2,
         "state": "deteriorating",
-        "explanation": "2026-09: rose by 0.3% versus 2025-09; that is deteriorating under the published direction rule.",
+        "explanation": "2026-10: rose by 0.3% versus 2025-10; that is deteriorating under the published direction rule.",
         "rule": {
           "direction": "lower",
           "noiseBand": 0.1
@@ -826,9 +826,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.2
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-productivity",
@@ -903,9 +901,7 @@
           "direction": "structural-higher",
           "noiseBand": 500
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-investment",
@@ -980,9 +976,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-rd",
@@ -1057,9 +1051,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.1
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-fdi",
@@ -1514,29 +1506,6 @@
   ],
   "news": [
     {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_410_441.html",
-      "title": "Auftragseingang im Bauhauptgewerbe im September 2026: -16,1 % zum Vormonat",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_410_441.html",
-      "publishedAt": "2026-11-25T07:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 10,
-      "topics": [
-        "Macro & demand",
-        "Industry & investment"
-      ],
-      "polarity": "positive",
-      "rules": [
-        "authority +4",
-        "priority topic +2",
-        "binding or company event +3",
-        "quantified magnitude +2"
-      ],
-      "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a positive signal under the headline rule, not a forecast."
-    },
-    {
       "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
       "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
@@ -1625,42 +1594,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-01T23:53:56.348Z",
+      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
-      "status": "stale",
-      "lastSuccessAt": "2026-12-01T23:53:56.348Z",
-      "message": "6/10 series refreshed. This operation was aborted This operation was aborted"
+      "status": "fresh",
+      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-01T23:53:56.348Z",
+      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-01T23:53:56.348Z",
+      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-01T23:53:56.348Z",
+      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-01T23:53:56.348Z",
+      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
       "message": null
     }
   ],
