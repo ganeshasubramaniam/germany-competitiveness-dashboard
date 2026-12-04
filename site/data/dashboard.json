@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:03:29.375Z",
+  "generatedAt": "2026-12-04T05:58:06.400Z",
   "status": "healthy",
   "countries": {
     "eu": [
@@ -1506,6 +1506,28 @@
   ],
   "news": [
     {
+      "id": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
+      "title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
+      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
+      "publishedAt": "2026-12-03T10:00:00.000Z",
+      "source": "Deutsche Bundesbank",
+      "sourceId": "bundesbank",
+      "kind": "official-policy",
+      "authority": 3,
+      "score": 8,
+      "topics": [
+        "Industry & investment",
+        "Finance & capital"
+      ],
+      "polarity": "positive",
+      "rules": [
+        "authority +3",
+        "priority topic +2",
+        "binding or company event +3"
+      ],
+      "whyItMatters": "Capacity, orders and investment change Germany's future industrial base. This is a positive signal under the headline rule, not a forecast."
+    },
+    {
       "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
       "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
@@ -1567,26 +1589,6 @@
         "quantified magnitude +2"
       ],
       "whyItMatters": "Trade access and concentrated dependencies shape the resilience of export industries. This is a mixed signal under the headline rule, not a forecast."
-    },
-    {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
-      "title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
-      "publishedAt": "2026-11-26T07:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 6,
-      "topics": [
-        "Macro & demand"
-      ],
-      "polarity": "mixed",
-      "rules": [
-        "authority +4",
-        "priority topic +2"
-      ],
-      "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a mixed signal under the headline rule, not a forecast."
     }
   ],
   "sourceHealth": [
@@ -1594,42 +1596,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
       "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-03T05:03:29.375Z",
+      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
       "message": null
     }
   ],
