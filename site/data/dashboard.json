@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:58:06.400Z",
+  "generatedAt": "2026-12-05T14:23:27.611Z",
   "status": "healthy",
   "countries": {
     "eu": [
@@ -463,8 +463,8 @@
         {
           "code": "FR",
           "shortLabel": "FR",
-          "value": 101.8,
-          "period": "2026-09"
+          "value": 103.6,
+          "period": "2026-10"
         },
         {
           "code": "IT",
@@ -490,7 +490,7 @@
         "period": "2026-09",
         "previousValue": 91.4,
         "previousPeriod": "2025-09",
-        "peerMedian": 101.8,
+        "peerMedian": 105.35,
         "state": "mixed",
         "explanation": "2026-09: rose by 0.8 versus 2025-09, inside the 1-point noise band or subject to a data flag.",
         "rule": {
@@ -1506,6 +1506,27 @@
   ],
   "news": [
     {
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+      "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "source": "Destatis",
+      "sourceId": "destatis",
+      "kind": "official-statistics",
+      "authority": 4,
+      "score": 8,
+      "topics": [
+        "Energy & infrastructure"
+      ],
+      "polarity": "mixed",
+      "rules": [
+        "authority +4",
+        "priority topic +2",
+        "quantified magnitude +2"
+      ],
+      "whyItMatters": "Energy and infrastructure costs affect industrial location, margins and investment. This is a mixed signal under the headline rule, not a forecast."
+    },
+    {
       "id": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
       "title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
       "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
@@ -1596,42 +1617,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
+      "lastSuccessAt": "2026-12-05T14:23:27.611Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
+      "lastSuccessAt": "2026-12-05T14:23:27.611Z",
       "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
+      "lastSuccessAt": "2026-12-05T14:23:27.611Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
+      "lastSuccessAt": "2026-12-05T14:23:27.611Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
+      "lastSuccessAt": "2026-12-05T14:23:27.611Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-04T05:58:06.400Z",
+      "lastSuccessAt": "2026-12-05T14:23:27.611Z",
       "message": null
     }
   ],
