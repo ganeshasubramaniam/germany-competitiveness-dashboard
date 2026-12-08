@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:01:21.424Z",
+  "generatedAt": "2026-12-08T16:44:42.023Z",
   "status": "healthy",
   "countries": {
     "eu": [
@@ -646,8 +646,8 @@
         {
           "code": "EU27_2020",
           "shortLabel": "EU",
-          "value": 2.26,
-          "period": "2024"
+          "value": 2.23,
+          "period": "2025"
         },
         {
           "code": "FR",
@@ -679,7 +679,7 @@
         "period": "2025",
         "previousValue": 3.12,
         "previousPeriod": "2024",
-        "peerMedian": 1.845,
+        "peerMedian": 2.19,
         "state": "structural",
         "explanation": "2025: Germany is above the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
@@ -1529,6 +1529,27 @@
       "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a positive signal under the headline rule, not a forecast."
     },
     {
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
+      "title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
+      "publishedAt": "2026-12-08T07:00:00.000Z",
+      "source": "Destatis",
+      "sourceId": "destatis",
+      "kind": "official-statistics",
+      "authority": 4,
+      "score": 8,
+      "topics": [
+        "Macro & demand"
+      ],
+      "polarity": "mixed",
+      "rules": [
+        "authority +4",
+        "priority topic +2",
+        "quantified magnitude +2"
+      ],
+      "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a mixed signal under the headline rule, not a forecast."
+    },
+    {
       "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
       "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
@@ -1548,49 +1569,6 @@
         "quantified magnitude +2"
       ],
       "whyItMatters": "Energy and infrastructure costs affect industrial location, margins and investment. This is a mixed signal under the headline rule, not a forecast."
-    },
-    {
-      "id": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
-      "title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
-      "publishedAt": "2026-12-03T10:00:00.000Z",
-      "source": "Deutsche Bundesbank",
-      "sourceId": "bundesbank",
-      "kind": "official-policy",
-      "authority": 3,
-      "score": 8,
-      "topics": [
-        "Industry & investment",
-        "Finance & capital"
-      ],
-      "polarity": "positive",
-      "rules": [
-        "authority +3",
-        "priority topic +2",
-        "binding or company event +3"
-      ],
-      "whyItMatters": "Capacity, orders and investment change Germany's future industrial base. This is a positive signal under the headline rule, not a forecast."
-    },
-    {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
-      "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 8,
-      "topics": [
-        "Macro & demand"
-      ],
-      "polarity": "mixed",
-      "rules": [
-        "authority +4",
-        "priority topic +2",
-        "quantified magnitude +2"
-      ],
-      "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a mixed signal under the headline rule, not a forecast."
     }
   ],
   "sourceHealth": [
@@ -1598,42 +1576,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-07T17:01:21.424Z",
+      "lastSuccessAt": "2026-12-08T16:44:42.023Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-07T17:01:21.424Z",
+      "lastSuccessAt": "2026-12-08T16:44:42.023Z",
       "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-07T17:01:21.424Z",
+      "lastSuccessAt": "2026-12-08T16:44:42.023Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-07T17:01:21.424Z",
+      "lastSuccessAt": "2026-12-08T16:44:42.023Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-07T17:01:21.424Z",
+      "lastSuccessAt": "2026-12-08T16:44:42.023Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-07T17:01:21.424Z",
+      "lastSuccessAt": "2026-12-08T16:44:42.023Z",
       "message": null
     }
   ],

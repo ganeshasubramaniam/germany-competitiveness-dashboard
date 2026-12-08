@@ -8,12 +8,6 @@
       "lastSeenAt": "2026-11-15T12:45:02.907Z"
     },
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_45_p002.html",
-      "title": "Produktion von Nahrungsergänzungsmitteln seit 2019 um 48,4 % gestiegen",
-      "firstSeenAt": "2026-11-03T12:48:40.633Z",
-      "lastSeenAt": "2026-11-08T11:56:38.838Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_385_421.html",
       "title": "Auftragseingang im Verarbeitenden Gewerbe im September 2026: +4,4 % zum Vormonat",
       "firstSeenAt": "2026-11-05T13:13:09.437Z",
@@ -149,13 +143,19 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
       "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
       "firstSeenAt": "2026-12-05T14:23:27.611Z",
-      "lastSeenAt": "2026-12-07T17:01:21.424Z"
+      "lastSeenAt": "2026-12-08T16:44:42.023Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html",
       "title": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
       "firstSeenAt": "2026-12-07T17:01:21.424Z",
-      "lastSeenAt": "2026-12-07T17:01:21.424Z"
+      "lastSeenAt": "2026-12-08T16:44:42.023Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
+      "title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
+      "firstSeenAt": "2026-12-08T16:44:42.023Z",
+      "lastSeenAt": "2026-12-08T16:44:42.023Z"
     }
   ]
 }
