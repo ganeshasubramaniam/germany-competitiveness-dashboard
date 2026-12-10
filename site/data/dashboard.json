@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:58:39.242Z",
-  "status": "degraded",
+  "generatedAt": "2026-12-10T20:54:25.828Z",
+  "status": "healthy",
   "countries": {
     "eu": [
       {
@@ -826,9 +826,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.2
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-productivity",
@@ -1128,9 +1126,7 @@
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-manufacturing",
@@ -1280,9 +1276,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-working-age",
@@ -1535,6 +1529,48 @@
       "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a positive signal under the headline rule, not a forecast."
     },
     {
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+      "title": "Inflationsrate im November 2026 bei +2,6 %",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "source": "Destatis",
+      "sourceId": "destatis",
+      "kind": "official-statistics",
+      "authority": 4,
+      "score": 8,
+      "topics": [
+        "Macro & demand"
+      ],
+      "polarity": "mixed",
+      "rules": [
+        "authority +4",
+        "priority topic +2",
+        "quantified magnitude +2"
+      ],
+      "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a mixed signal under the headline rule, not a forecast."
+    },
+    {
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
+      "title": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "source": "Destatis",
+      "sourceId": "destatis",
+      "kind": "official-statistics",
+      "authority": 4,
+      "score": 8,
+      "topics": [
+        "Industry & investment"
+      ],
+      "polarity": "mixed",
+      "rules": [
+        "authority +4",
+        "priority topic +2",
+        "quantified magnitude +2"
+      ],
+      "whyItMatters": "Capacity, orders and investment change Germany's future industrial base. This is a mixed signal under the headline rule, not a forecast."
+    },
+    {
       "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
       "title": "Exporte im Oktober 2026: -2,1 % zum September 2026",
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
@@ -1575,27 +1611,6 @@
         "quantified magnitude +2"
       ],
       "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a mixed signal under the headline rule, not a forecast."
-    },
-    {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
-      "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 8,
-      "topics": [
-        "Energy & infrastructure"
-      ],
-      "polarity": "mixed",
-      "rules": [
-        "authority +4",
-        "priority topic +2",
-        "quantified magnitude +2"
-      ],
-      "whyItMatters": "Energy and infrastructure costs affect industrial location, margins and investment. This is a mixed signal under the headline rule, not a forecast."
     }
   ],
   "sourceHealth": [
@@ -1603,42 +1618,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-09T18:58:39.242Z",
+      "lastSuccessAt": "2026-12-10T20:54:25.828Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
-      "status": "stale",
-      "lastSuccessAt": "2026-12-09T18:58:39.242Z",
-      "message": "7/10 series refreshed. This operation was aborted This operation was aborted"
+      "status": "fresh",
+      "lastSuccessAt": "2026-12-10T20:54:25.828Z",
+      "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-09T18:58:39.242Z",
+      "lastSuccessAt": "2026-12-10T20:54:25.828Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-09T18:58:39.242Z",
+      "lastSuccessAt": "2026-12-10T20:54:25.828Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-09T18:58:39.242Z",
+      "lastSuccessAt": "2026-12-10T20:54:25.828Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-09T18:58:39.242Z",
+      "lastSuccessAt": "2026-12-10T20:54:25.828Z",
       "message": null
     }
   ],

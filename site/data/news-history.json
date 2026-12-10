@@ -8,18 +8,6 @@
       "lastSeenAt": "2026-11-15T12:45:02.907Z"
     },
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_385_421.html",
-      "title": "Auftragseingang im Verarbeitenden Gewerbe im September 2026: +4,4 % zum Vormonat",
-      "firstSeenAt": "2026-11-05T13:13:09.437Z",
-      "lastSeenAt": "2026-11-10T13:28:56.314Z"
-    },
-    {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_386_122.html",
-      "title": "Zahl der Privathaushalte kann bis zum Jahr 2050 um bis zu 5 % zurückgehen",
-      "firstSeenAt": "2026-11-05T13:13:09.437Z",
-      "lastSeenAt": "2026-11-10T13:28:56.314Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_389_421.html",
       "title": "Produktion im September 2026: +0,7 % zum Vormonat",
       "firstSeenAt": "2026-11-06T12:57:38.872Z",
@@ -149,19 +137,31 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html",
       "title": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
       "firstSeenAt": "2026-12-07T17:01:21.424Z",
-      "lastSeenAt": "2026-12-09T18:58:39.242Z"
+      "lastSeenAt": "2026-12-10T20:54:25.828Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
       "title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
       "firstSeenAt": "2026-12-08T16:44:42.023Z",
-      "lastSeenAt": "2026-12-09T18:58:39.242Z"
+      "lastSeenAt": "2026-12-10T20:54:25.828Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
       "title": "Exporte im Oktober 2026: -2,1 % zum September 2026",
       "firstSeenAt": "2026-12-09T18:58:39.242Z",
-      "lastSeenAt": "2026-12-09T18:58:39.242Z"
+      "lastSeenAt": "2026-12-10T20:54:25.828Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+      "title": "Inflationsrate im November 2026 bei +2,6 %",
+      "firstSeenAt": "2026-12-10T20:54:25.828Z",
+      "lastSeenAt": "2026-12-10T20:54:25.828Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
+      "title": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
+      "firstSeenAt": "2026-12-10T20:54:25.828Z",
+      "lastSeenAt": "2026-12-10T20:54:25.828Z"
     }
   ]
 }
