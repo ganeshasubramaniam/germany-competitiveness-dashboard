@@ -8,12 +8,6 @@
       "lastSeenAt": "2026-11-15T12:45:02.907Z"
     },
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_389_421.html",
-      "title": "Produktion im September 2026: +0,7 % zum Vormonat",
-      "firstSeenAt": "2026-11-06T12:57:38.872Z",
-      "lastSeenAt": "2026-11-11T12:43:49.984Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_390_51.html",
       "title": "Exporte im September 2026: +2,0 % zum August 2026",
       "firstSeenAt": "2026-11-09T13:55:11.465Z",
@@ -149,19 +143,31 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
       "title": "Exporte im Oktober 2026: -2,1 % zum September 2026",
       "firstSeenAt": "2026-12-09T18:58:39.242Z",
-      "lastSeenAt": "2026-12-10T20:54:25.828Z"
+      "lastSeenAt": "2026-12-11T21:58:43.328Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
       "title": "Inflationsrate im November 2026 bei +2,6 %",
       "firstSeenAt": "2026-12-10T20:54:25.828Z",
-      "lastSeenAt": "2026-12-10T20:54:25.828Z"
+      "lastSeenAt": "2026-12-11T21:58:43.328Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
       "title": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
       "firstSeenAt": "2026-12-10T20:54:25.828Z",
-      "lastSeenAt": "2026-12-10T20:54:25.828Z"
+      "lastSeenAt": "2026-12-11T21:58:43.328Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
+      "title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
+      "firstSeenAt": "2026-12-11T21:58:43.328Z",
+      "lastSeenAt": "2026-12-11T21:58:43.328Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
+      "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
+      "firstSeenAt": "2026-12-11T21:58:43.328Z",
+      "lastSeenAt": "2026-12-11T21:58:43.328Z"
     }
   ]
 }
