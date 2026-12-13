@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:45:18.754Z",
+  "generatedAt": "2026-12-13T19:57:13.672Z",
   "status": "degraded",
   "countries": {
     "eu": [
@@ -1624,42 +1624,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-12T20:45:18.754Z",
+      "lastSuccessAt": "2026-12-13T19:57:13.672Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
       "status": "stale",
-      "lastSuccessAt": "2026-12-12T20:45:18.754Z",
+      "lastSuccessAt": "2026-12-13T19:57:13.672Z",
       "message": "6/10 series refreshed. This operation was aborted This operation was aborted"
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-12T20:45:18.754Z",
+      "lastSuccessAt": "2026-12-13T19:57:13.672Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-12T20:45:18.754Z",
+      "lastSuccessAt": "2026-12-13T19:57:13.672Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-12T20:45:18.754Z",
+      "lastSuccessAt": "2026-12-13T19:57:13.672Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-12T20:45:18.754Z",
+      "lastSuccessAt": "2026-12-13T19:57:13.672Z",
       "message": null
     }
   ],
