@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "items": [
     {
-      "url": "https://news.sap.com/germany/2026/11/luecke-ki-governance/",
-      "title": "Die Lücke in der KI-Governance: Warum verantwortungsvolle KI die Akzeptanz fördert",
-      "firstSeenAt": "2026-11-02T13:30:35.338Z",
-      "lastSeenAt": "2026-11-15T12:45:02.907Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html",
       "title": "Inflationsrate im Oktober 2026 bei +2,8 %",
       "firstSeenAt": "2026-11-11T12:43:49.984Z",
@@ -143,7 +137,7 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
       "title": "Inflationsrate im November 2026 bei +2,6 %",
       "firstSeenAt": "2026-12-10T20:54:25.828Z",
-      "lastSeenAt": "2026-12-14T22:42:16.927Z"
+      "lastSeenAt": "2026-12-16T01:13:25.195Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
@@ -155,13 +149,25 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
       "title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
       "firstSeenAt": "2026-12-11T21:58:43.328Z",
-      "lastSeenAt": "2026-12-14T22:42:16.927Z"
+      "lastSeenAt": "2026-12-16T01:13:25.195Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
       "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
       "firstSeenAt": "2026-12-11T21:58:43.328Z",
-      "lastSeenAt": "2026-12-14T22:42:16.927Z"
+      "lastSeenAt": "2026-12-16T01:13:25.195Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html",
+      "title": "Großhandelspreise im November 2026: +8,0 % gegenüber November 2025",
+      "firstSeenAt": "2026-12-16T01:13:25.195Z",
+      "lastSeenAt": "2026-12-16T01:13:25.195Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_431_639.html",
+      "title": "Jeder sechste Haushalt nutzt smarte Energiemanagement-Systeme",
+      "firstSeenAt": "2026-12-16T01:13:25.195Z",
+      "lastSeenAt": "2026-12-16T01:13:25.195Z"
     }
   ]
 }
