@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "items": [
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html",
-      "title": "Inflationsrate im Oktober 2026 bei +2,8 %",
-      "firstSeenAt": "2026-11-11T12:43:49.984Z",
-      "lastSeenAt": "2026-11-16T13:40:23.378Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_395_73.html",
       "title": "Statistik der Grundsteuerwerte zeigt strukturelle Unterschiede in der Verteilung des Grundbesitzes in Deutschland",
       "firstSeenAt": "2026-11-12T13:47:00.208Z",
@@ -149,25 +143,31 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
       "title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
       "firstSeenAt": "2026-12-11T21:58:43.328Z",
-      "lastSeenAt": "2026-12-16T01:13:25.195Z"
+      "lastSeenAt": "2026-12-16T15:59:05.216Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
       "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
       "firstSeenAt": "2026-12-11T21:58:43.328Z",
-      "lastSeenAt": "2026-12-16T01:13:25.195Z"
+      "lastSeenAt": "2026-12-16T15:59:05.216Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html",
       "title": "Großhandelspreise im November 2026: +8,0 % gegenüber November 2025",
       "firstSeenAt": "2026-12-16T01:13:25.195Z",
-      "lastSeenAt": "2026-12-16T01:13:25.195Z"
+      "lastSeenAt": "2026-12-16T15:59:05.216Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_431_639.html",
       "title": "Jeder sechste Haushalt nutzt smarte Energiemanagement-Systeme",
       "firstSeenAt": "2026-12-16T01:13:25.195Z",
       "lastSeenAt": "2026-12-16T01:13:25.195Z"
+    },
+    {
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_440_321.html",
+      "title": "Rund 12 Kilogramm weniger Haushaltsabfälle pro Kopf im Jahr 2025",
+      "firstSeenAt": "2026-12-16T15:59:05.216Z",
+      "lastSeenAt": "2026-12-16T15:59:05.216Z"
     }
   ]
 }
