@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:59:05.216Z",
-  "status": "healthy",
+  "generatedAt": "2026-12-17T11:41:43.529Z",
+  "status": "degraded",
   "countries": {
     "eu": [
       {
@@ -826,7 +826,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.2
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-productivity",
@@ -1276,7 +1278,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-working-age",
@@ -1506,67 +1510,26 @@
   ],
   "news": [
     {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html",
-      "title": "Großhandelspreise im November 2026: +8,0 % gegenüber November 2025",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html",
-      "publishedAt": "2026-12-15T07:00:00.000Z",
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html",
+      "title": "Auftragsbestand im Verarbeitenden Gewerbe im Oktober 2026: +0,4 % zum Vormonat",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html",
+      "publishedAt": "2026-12-17T07:00:00.000Z",
       "source": "Destatis",
       "sourceId": "destatis",
       "kind": "official-statistics",
       "authority": 4,
-      "score": 8,
+      "score": 10,
       "topics": [
-        "Trade & resilience"
+        "Industry & investment"
       ],
-      "polarity": "mixed",
+      "polarity": "positive",
       "rules": [
         "authority +4",
         "priority topic +2",
+        "binding or company event +3",
         "quantified magnitude +2"
       ],
-      "whyItMatters": "Trade access and concentrated dependencies shape the resilience of export industries. This is a mixed signal under the headline rule, not a forecast."
-    },
-    {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
-      "title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
-      "publishedAt": "2026-12-11T07:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 8,
-      "topics": [
-        "Energy & infrastructure"
-      ],
-      "polarity": "mixed",
-      "rules": [
-        "authority +4",
-        "priority topic +2",
-        "quantified magnitude +2"
-      ],
-      "whyItMatters": "Energy and infrastructure costs affect industrial location, margins and investment. This is a mixed signal under the headline rule, not a forecast."
-    },
-    {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
-      "title": "Unternehmensinsolvenzen im September 2026: +13,4 % gegenüber September 2025",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
-      "publishedAt": "2026-12-11T07:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 8,
-      "topics": [
-        "Macro & demand"
-      ],
-      "polarity": "negative",
-      "rules": [
-        "authority +4",
-        "priority topic +2",
-        "quantified magnitude +2"
-      ],
-      "whyItMatters": "It changes the evidence on demand, output or business resilience. This is a negative signal under the headline rule, not a forecast."
+      "whyItMatters": "Capacity, orders and investment change Germany's future industrial base. This is a positive signal under the headline rule, not a forecast."
     },
     {
       "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_440_321.html",
@@ -1594,42 +1557,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-16T15:59:05.216Z",
+      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
-      "status": "fresh",
-      "lastSuccessAt": "2026-12-16T15:59:05.216Z",
-      "message": null
+      "status": "stale",
+      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
+      "message": "8/10 series refreshed. This operation was aborted This operation was aborted"
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-16T15:59:05.216Z",
+      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-16T15:59:05.216Z",
+      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-16T15:59:05.216Z",
+      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-16T15:59:05.216Z",
+      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
       "message": null
     }
   ],
