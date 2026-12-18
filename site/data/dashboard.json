@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:41:43.529Z",
+  "generatedAt": "2026-12-18T11:20:38.333Z",
   "status": "degraded",
   "countries": {
     "eu": [
@@ -538,8 +538,8 @@
         {
           "code": "NL",
           "shortLabel": "NL",
-          "value": 4,
-          "period": "2026-10"
+          "value": 4.2,
+          "period": "2026-11"
         },
         {
           "code": "PL",
@@ -553,7 +553,7 @@
         "period": "2026-10",
         "previousValue": 3.8,
         "previousPeriod": "2025-10",
-        "peerMedian": 6.2,
+        "peerMedian": 6.35,
         "state": "deteriorating",
         "explanation": "2026-10: rose by 0.3% versus 2025-10; that is deteriorating under the published direction rule.",
         "rule": {
@@ -768,37 +768,37 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 0.239578342117881,
+          "value": 0.228942151650855,
           "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 1.53795434836212,
+          "value": 1.39916919064207,
           "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 0.840949955479587,
+          "value": 0.804517938987416,
           "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 0.539583636778445,
+          "value": 0.617711401685582,
           "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 1.78463214703797,
+          "value": 1.56473281512986,
           "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 3.5727250346774,
+          "value": 3.8276172377935,
           "period": "2025"
         },
         {
@@ -810,25 +810,23 @@
         {
           "code": "CHN",
           "shortLabel": "CN",
-          "value": 4.95994886240992,
+          "value": 4.95994886238805,
           "period": "2025"
         }
       ],
       "germany": {
-        "value": 0.239578342117881,
+        "value": 0.228942151650855,
         "period": "2025",
-        "previousValue": -0.495851897260366,
+        "previousValue": 0,
         "previousPeriod": "2024",
-        "peerMedian": 1.78463214703797,
+        "peerMedian": 1.56473281512986,
         "state": "structural",
         "explanation": "2025: Germany is below the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-higher",
           "noiseBand": 0.2
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-productivity",
@@ -903,7 +901,9 @@
           "direction": "structural-higher",
           "noiseBand": 500
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-investment",
@@ -978,7 +978,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-rd",
@@ -1053,7 +1055,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.1
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-fdi",
@@ -1128,7 +1132,9 @@
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-manufacturing",
@@ -1203,7 +1209,9 @@
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-high-tech-exports",
@@ -1355,7 +1363,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-old-age",
@@ -1430,7 +1440,9 @@
           "direction": "structural-lower",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-broadband",
@@ -1505,7 +1517,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     }
   ],
   "news": [
@@ -1532,24 +1546,67 @@
       "whyItMatters": "Capacity, orders and investment change Germany's future industrial base. This is a positive signal under the headline rule, not a forecast."
     },
     {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_440_321.html",
-      "title": "Rund 12 Kilogramm weniger Haushaltsabfälle pro Kopf im Jahr 2025",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_440_321.html",
-      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html",
+      "title": "Baugenehmigungen für Wohnungen im Oktober 2026: +13,5 % zum Vorjahresmonat",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
       "source": "Destatis",
       "sourceId": "destatis",
       "kind": "official-statistics",
       "authority": 4,
-      "score": 6,
+      "score": 8,
       "topics": [
-        "Finance & capital"
+        "Regulation & competition"
       ],
       "polarity": "mixed",
       "rules": [
         "authority +4",
-        "priority topic +2"
+        "priority topic +2",
+        "quantified magnitude +2"
       ],
-      "whyItMatters": "Financing conditions determine whether viable projects become productive assets. This is a mixed signal under the headline rule, not a forecast."
+      "whyItMatters": "Binding policy can change the cost, speed and certainty of doing business. This is a mixed signal under the headline rule, not a forecast."
+    },
+    {
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_446_51.html",
+      "title": "Außenhandel mit Kanada steigt von Januar bis Oktober 2026 um 12,6 % zum Vorjahreszeitraum",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_446_51.html",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "source": "Destatis",
+      "sourceId": "destatis",
+      "kind": "official-statistics",
+      "authority": 4,
+      "score": 8,
+      "topics": [
+        "Trade & resilience"
+      ],
+      "polarity": "positive",
+      "rules": [
+        "authority +4",
+        "priority topic +2",
+        "quantified magnitude +2"
+      ],
+      "whyItMatters": "Trade access and concentrated dependencies shape the resilience of export industries. This is a positive signal under the headline rule, not a forecast."
+    },
+    {
+      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
+      "title": "Gastgewerbeumsatz im Oktober 2026 real 0,8 % niedriger als im Vormonat",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "source": "Destatis",
+      "sourceId": "destatis",
+      "kind": "official-statistics",
+      "authority": 4,
+      "score": 8,
+      "topics": [
+        "Energy & infrastructure"
+      ],
+      "polarity": "mixed",
+      "rules": [
+        "authority +4",
+        "priority topic +2",
+        "quantified magnitude +2"
+      ],
+      "whyItMatters": "Energy and infrastructure costs affect industrial location, margins and investment. This is a mixed signal under the headline rule, not a forecast."
     }
   ],
   "sourceHealth": [
@@ -1557,42 +1614,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
+      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
       "status": "stale",
-      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
-      "message": "8/10 series refreshed. This operation was aborted This operation was aborted"
+      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
+      "message": "1/10 series refreshed. This operation was aborted This operation was aborted"
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
+      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
+      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
+      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-17T11:41:43.529Z",
+      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
       "message": null
     }
   ],
