@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:20:38.333Z",
-  "status": "degraded",
+  "generatedAt": "2026-12-19T10:47:34.480Z",
+  "status": "healthy",
   "countries": {
     "eu": [
       {
@@ -843,67 +843,65 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 125086.345177807,
+          "value": 126589.889382483,
           "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 119167.837033365,
+          "value": 119441.367123713,
           "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 128587.127837241,
+          "value": 128666.961638221,
           "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 131480.575156627,
+          "value": 131822.135355085,
           "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 129804.614832068,
+          "value": 129522.0947405,
           "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 96960.1448923207,
+          "value": 97462.0426682302,
           "period": "2025"
         },
         {
           "code": "USA",
           "shortLabel": "US",
-          "value": 156983.22001681,
+          "value": 156983.220016809,
           "period": "2025"
         },
         {
           "code": "CHN",
           "shortLabel": "CN",
-          "value": 48125.7905914578,
+          "value": 48125.7905914285,
           "period": "2025"
         }
       ],
       "germany": {
-        "value": 125086.345177807,
+        "value": 126589.889382483,
         "period": "2025",
-        "previousValue": 123669.324150945,
+        "previousValue": 125215.411225674,
         "previousPeriod": "2024",
-        "peerMedian": 128587.127837241,
+        "peerMedian": 128666.961638221,
         "state": "structural",
         "explanation": "2025: Germany is below the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-higher",
           "noiseBand": 500
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-investment",
@@ -920,37 +918,37 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 20.312556628657,
+          "value": 20.2019996865141,
           "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 21.3140333641536,
+          "value": 21.4611686461378,
           "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 22.0193072027382,
+          "value": 22.1856301649194,
           "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 21.8347372224523,
+          "value": 22.0003598230024,
           "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 19.7973136813689,
+          "value": 20.11244008307,
           "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 17.0286414261905,
+          "value": 17.3064830767989,
           "period": "2025"
         },
         {
@@ -962,25 +960,23 @@
         {
           "code": "CHN",
           "shortLabel": "CN",
-          "value": 39.6519325237885,
-          "period": "2024"
+          "value": 37.8375469155973,
+          "period": "2025"
         }
       ],
       "germany": {
-        "value": 20.312556628657,
+        "value": 20.2019996865141,
         "period": "2025",
-        "previousValue": 20.4603173503166,
+        "previousValue": 20.4760721596375,
         "previousPeriod": "2024",
-        "peerMedian": 21.3140333641536,
+        "peerMedian": 21.7307642345701,
         "state": "structural",
         "explanation": "2025: Germany is below the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-rd",
@@ -997,31 +993,31 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 3.1539,
+          "value": 3.12866,
           "period": "2023"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 2.26277335792335,
+          "value": 2.26145610097042,
           "period": "2023"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 2.17832,
+          "value": 2.17517,
           "period": "2023"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 1.37935,
+          "value": 1.37204,
           "period": "2023"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 2.26719,
+          "value": 2.3049,
           "period": "2023"
         },
         {
@@ -1033,31 +1029,29 @@
         {
           "code": "USA",
           "shortLabel": "US",
-          "value": 3.44716,
+          "value": 3.43591,
           "period": "2023"
         },
         {
           "code": "CHN",
           "shortLabel": "CN",
-          "value": 2.57729,
+          "value": 2.57728,
           "period": "2023"
         }
       ],
       "germany": {
-        "value": 3.1539,
+        "value": 3.12866,
         "period": "2023",
-        "previousValue": 3.07096,
+        "previousValue": 3.0436,
         "previousPeriod": "2022",
-        "peerMedian": 2.26277335792335,
+        "peerMedian": 2.26145610097042,
         "state": "structural",
         "explanation": "2023: Germany is above the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-higher",
           "noiseBand": 0.1
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-fdi",
@@ -1074,37 +1068,37 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 1.88462297077009,
+          "value": 1.85974269065236,
           "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 1.23319950342594,
+          "value": 1.40218162483615,
           "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 1.81489710678777,
+          "value": 1.80763352796735,
           "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 0.0346029836604571,
+          "value": 1.13674526885039,
           "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 0.30183584045909,
+          "value": 0.304125306123036,
           "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 2.02222753667037,
+          "value": 2.26541431826409,
           "period": "2025"
         },
         {
@@ -1121,20 +1115,18 @@
         }
       ],
       "germany": {
-        "value": 1.88462297077009,
+        "value": 1.85974269065236,
         "period": "2025",
-        "previousValue": 1.33680512940413,
+        "previousValue": 1.31914028936721,
         "previousPeriod": "2024",
-        "peerMedian": 0.997793283652424,
+        "peerMedian": 1.13674526885039,
         "state": "structural",
         "explanation": "2025: Germany is above the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-manufacturing",
@@ -1151,44 +1143,44 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 17.613151047784,
+          "value": 17.3806270158575,
           "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 14.2709445725283,
+          "value": 14.2454062913944,
           "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 9.48622447878377,
+          "value": 9.44825872361663,
           "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 15.0015896468486,
+          "value": 14.9555331616632,
           "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 10.0816646290076,
+          "value": 10.1581354184553,
           "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 15.0456983931731,
+          "value": 14.8540606641375,
           "period": "2025"
         },
         {
           "code": "USA",
           "shortLabel": "US",
-          "value": 10.5250313827085,
-          "period": "2021"
+          "value": 9.88312756909487,
+          "period": "2024"
         },
         {
           "code": "CHN",
@@ -1198,20 +1190,18 @@
         }
       ],
       "germany": {
-        "value": 17.613151047784,
+        "value": 17.3806270158575,
         "period": "2025",
-        "previousValue": 18.0067082931968,
+        "previousValue": 18.0799372683465,
         "previousPeriod": "2024",
-        "peerMedian": 14.63626710968845,
+        "peerMedian": 14.54973347776595,
         "state": "structural",
         "explanation": "2025: Germany is above the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-high-tech-exports",
@@ -1228,67 +1218,65 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 17.9772990379432,
-          "period": "2024"
+          "value": 18.8110283655676,
+          "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 20.5560787740106,
-          "period": "2024"
+          "value": 22.037862952713,
+          "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 23.1371073769038,
-          "period": "2024"
+          "value": 25.2339753960192,
+          "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 11.891145607858,
-          "period": "2024"
+          "value": 14.3533494731733,
+          "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 23.4680052763745,
-          "period": "2024"
+          "value": 23.1685985628285,
+          "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 13.5099699026858,
-          "period": "2024"
+          "value": 14.2754184231353,
+          "period": "2025"
         },
         {
           "code": "USA",
           "shortLabel": "US",
-          "value": 24.322982844202,
-          "period": "2024"
+          "value": 26.5019241179886,
+          "period": "2025"
         },
         {
           "code": "CHN",
           "shortLabel": "CN",
-          "value": 26.2777380479223,
-          "period": "2024"
+          "value": 26.7290103127882,
+          "period": "2025"
         }
       ],
       "germany": {
-        "value": 17.9772990379432,
-        "period": "2024",
-        "previousValue": 17.9190173120617,
-        "previousPeriod": "2023",
-        "peerMedian": 23.1371073769038,
+        "value": 18.8110283655676,
+        "period": "2025",
+        "previousValue": 17.9538619030423,
+        "previousPeriod": "2024",
+        "peerMedian": 23.1685985628285,
         "state": "structural",
-        "explanation": "2024: Germany is below the available peer median. This is structural context, not a daily momentum call.",
+        "explanation": "2025: Germany is below the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-working-age",
@@ -1311,7 +1299,7 @@
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 63.3497827617988,
+          "value": 63.3471198286243,
           "period": "2025"
         },
         {
@@ -1363,9 +1351,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-old-age",
@@ -1382,37 +1368,37 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 37.9792598551767,
+          "value": 37.9792603486802,
           "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 35.4267830734192,
+          "value": 35.4338155001251,
           "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 36.8131629312339,
+          "value": 36.8131631962168,
           "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 39.6841788691391,
+          "value": 39.6841775511158,
           "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 32.5073106994744,
+          "value": 32.5073072476856,
           "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 32.0345380648211,
+          "value": 32.0345361947139,
           "period": "2025"
         },
         {
@@ -1429,20 +1415,18 @@
         }
       ],
       "germany": {
-        "value": 37.9792598551767,
+        "value": 37.9792603486802,
         "period": "2025",
         "previousValue": 36.8802967502303,
         "previousPeriod": "2024",
-        "peerMedian": 32.5073106994744,
+        "peerMedian": 32.5073072476856,
         "state": "structural",
         "explanation": "2025: Germany is above the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-lower",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-broadband",
@@ -1459,67 +1443,65 @@
         {
           "code": "DEU",
           "shortLabel": "DE",
-          "value": 45.6069242965787,
-          "period": "2024"
+          "value": 46.1265684270873,
+          "period": "2025"
         },
         {
           "code": "EUU",
           "shortLabel": "EU",
-          "value": 38.6802657254509,
-          "period": "2022"
+          "value": 40.3,
+          "period": "2025"
         },
         {
           "code": "FRA",
           "shortLabel": "FR",
-          "value": 48.9251978969333,
-          "period": "2024"
+          "value": 49.4457651253539,
+          "period": "2025"
         },
         {
           "code": "ITA",
           "shortLabel": "IT",
-          "value": 31.7807732477772,
-          "period": "2024"
+          "value": 32.7713180850319,
+          "period": "2025"
         },
         {
           "code": "NLD",
           "shortLabel": "NL",
-          "value": 42.9782483069868,
-          "period": "2024"
+          "value": 42.6724436535837,
+          "period": "2025"
         },
         {
           "code": "POL",
           "shortLabel": "PL",
-          "value": 25.3612522999634,
-          "period": "2024"
+          "value": 26.5932852677086,
+          "period": "2025"
         },
         {
           "code": "USA",
           "shortLabel": "US",
-          "value": 38.8571729185246,
-          "period": "2024"
+          "value": 39.1063809406107,
+          "period": "2025"
         },
         {
           "code": "CHN",
           "shortLabel": "CN",
-          "value": 47.1933952081567,
-          "period": "2024"
+          "value": 48.7833772670514,
+          "period": "2025"
         }
       ],
       "germany": {
-        "value": 45.6069242965787,
-        "period": "2024",
-        "previousValue": 45.380522509099,
-        "previousPeriod": "2023",
-        "peerMedian": 40.9177106127557,
+        "value": 46.1265684270873,
+        "period": "2025",
+        "previousValue": 45.6069242965786,
+        "previousPeriod": "2024",
+        "peerMedian": 40.3,
         "state": "structural",
-        "explanation": "2024: Germany is above the available peer median. This is structural context, not a daily momentum call.",
+        "explanation": "2025: Germany is above the available peer median. This is structural context, not a daily momentum call.",
         "rule": {
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     }
   ],
   "news": [
@@ -1614,42 +1596,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
+      "lastSuccessAt": "2026-12-19T10:47:34.480Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
-      "status": "stale",
-      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
-      "message": "1/10 series refreshed. This operation was aborted This operation was aborted"
+      "status": "fresh",
+      "lastSuccessAt": "2026-12-19T10:47:34.480Z",
+      "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
+      "lastSuccessAt": "2026-12-19T10:47:34.480Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
+      "lastSuccessAt": "2026-12-19T10:47:34.480Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
+      "lastSuccessAt": "2026-12-19T10:47:34.480Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-18T11:20:38.333Z",
+      "lastSuccessAt": "2026-12-19T10:47:34.480Z",
       "message": null
     }
   ],

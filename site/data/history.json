@@ -15463,6 +15463,131 @@
           "state": "structural"
         }
       ]
+    },
+    {
+      "generatedAt": "2026-12-19T10:47:34.480Z",
+      "indicators": [
+        {
+          "id": "real-gdp-qoq",
+          "value": 0.1,
+          "period": "2026-Q3",
+          "state": "mixed"
+        },
+        {
+          "id": "productivity-hourly",
+          "value": 0.1,
+          "period": "2026-Q3",
+          "state": "mixed"
+        },
+        {
+          "id": "unit-labour-cost",
+          "value": 124.703,
+          "period": "2026-Q3",
+          "state": "mixed"
+        },
+        {
+          "id": "industrial-electricity-price",
+          "value": 0.1382,
+          "period": "2026-S1",
+          "state": "mixed"
+        },
+        {
+          "id": "industrial-gas-price",
+          "value": 0.0441,
+          "period": "2026-S1",
+          "state": "mixed"
+        },
+        {
+          "id": "industrial-production",
+          "value": 89.4,
+          "period": "2026-10",
+          "state": "deteriorating"
+        },
+        {
+          "id": "unemployment",
+          "value": 4.1,
+          "period": "2026-10",
+          "state": "deteriorating"
+        },
+        {
+          "id": "investment-share",
+          "value": 20.2,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "rd-intensity-eu",
+          "value": 3.07,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "old-age-dependency-eu",
+          "value": 35.9,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-gdp-growth",
+          "value": 0.228942151650855,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-productivity",
+          "value": 126589.889382483,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-investment",
+          "value": 20.2019996865141,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-rd",
+          "value": 3.12866,
+          "period": "2023",
+          "state": "structural"
+        },
+        {
+          "id": "global-fdi",
+          "value": 1.85974269065236,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-manufacturing",
+          "value": 17.3806270158575,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-high-tech-exports",
+          "value": 18.8110283655676,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-working-age",
+          "value": 62.4109003911736,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-old-age",
+          "value": 37.9792603486802,
+          "period": "2025",
+          "state": "structural"
+        },
+        {
+          "id": "global-broadband",
+          "value": 46.1265684270873,
+          "period": "2025",
+          "state": "structural"
+        }
+      ]
     }
   ]
 }
