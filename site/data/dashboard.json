@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:51:16.459Z",
-  "status": "healthy",
+  "generatedAt": "2026-12-21T13:00:04.551Z",
+  "status": "degraded",
   "countries": {
     "eu": [
       {
@@ -826,7 +826,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.2
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-productivity",
@@ -901,7 +903,9 @@
           "direction": "structural-higher",
           "noiseBand": 500
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "HTTP 502 from api.worldbank.org"
     },
     {
       "id": "global-investment",
@@ -976,7 +980,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     },
     {
       "id": "global-rd",
@@ -1051,7 +1057,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.1
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "HTTP 502 from api.worldbank.org"
     },
     {
       "id": "global-fdi",
@@ -1126,7 +1134,9 @@
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "HTTP 502 from api.worldbank.org"
     },
     {
       "id": "global-manufacturing",
@@ -1276,7 +1286,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "HTTP 502 from api.worldbank.org"
     },
     {
       "id": "global-working-age",
@@ -1351,7 +1363,9 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "HTTP 502 from api.worldbank.org"
     },
     {
       "id": "global-old-age",
@@ -1501,32 +1515,12 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      }
+      },
+      "stale": true,
+      "staleReason": "This operation was aborted"
     }
   ],
   "news": [
-    {
-      "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html",
-      "title": "Auftragsbestand im Verarbeitenden Gewerbe im Oktober 2026: +0,4 % zum Vormonat",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html",
-      "publishedAt": "2026-12-17T07:00:00.000Z",
-      "source": "Destatis",
-      "sourceId": "destatis",
-      "kind": "official-statistics",
-      "authority": 4,
-      "score": 10,
-      "topics": [
-        "Industry & investment"
-      ],
-      "polarity": "positive",
-      "rules": [
-        "authority +4",
-        "priority topic +2",
-        "binding or company event +3",
-        "quantified magnitude +2"
-      ],
-      "whyItMatters": "Capacity, orders and investment change Germany's future industrial base. This is a positive signal under the headline rule, not a forecast."
-    },
     {
       "id": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html",
       "title": "Baugenehmigungen für Wohnungen im Oktober 2026: +13,5 % zum Vorjahresmonat",
@@ -1596,42 +1590,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-20T10:51:16.459Z",
+      "lastSuccessAt": "2026-12-21T13:00:04.551Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
-      "status": "fresh",
-      "lastSuccessAt": "2026-12-20T10:51:16.459Z",
-      "message": null
+      "status": "stale",
+      "lastSuccessAt": "2026-12-21T13:00:04.551Z",
+      "message": "2/10 series refreshed. This operation was aborted HTTP 502 from api.worldbank.org"
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-20T10:51:16.459Z",
+      "lastSuccessAt": "2026-12-21T13:00:04.551Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-20T10:51:16.459Z",
+      "lastSuccessAt": "2026-12-21T13:00:04.551Z",
       "message": null
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-20T10:51:16.459Z",
+      "lastSuccessAt": "2026-12-21T13:00:04.551Z",
       "message": null
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-20T10:51:16.459Z",
+      "lastSuccessAt": "2026-12-21T13:00:04.551Z",
       "message": null
     }
   ],
