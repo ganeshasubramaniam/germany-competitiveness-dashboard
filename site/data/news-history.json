@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "items": [
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_403_421.html",
-      "title": "Auftragsbestand im Verarbeitenden Gewerbe im September 2026: +0,8 % zum Vormonat",
-      "firstSeenAt": "2026-11-18T13:59:49.688Z",
-      "lastSeenAt": "2026-11-23T15:59:35.926Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_402_3111.html",
       "title": "Baugenehmigungen für Wohnungen im September 2026: -14,8 % zum Vorjahresmonat",
       "firstSeenAt": "2026-11-18T13:59:49.688Z",
@@ -173,25 +167,25 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
       "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
       "firstSeenAt": "2026-12-22T12:42:49.788Z",
-      "lastSeenAt": "2026-12-23T12:20:13.661Z"
+      "lastSeenAt": "2026-12-24T12:29:22.787Z"
     },
     {
       "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
       "title": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
       "firstSeenAt": "2026-12-22T12:42:49.788Z",
-      "lastSeenAt": "2026-12-23T12:20:13.661Z"
+      "lastSeenAt": "2026-12-24T12:29:22.787Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html",
       "title": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
       "firstSeenAt": "2026-12-23T12:20:13.661Z",
-      "lastSeenAt": "2026-12-23T12:20:13.661Z"
+      "lastSeenAt": "2026-12-24T12:29:22.787Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
       "title": "Importpreise im November 2026: +11,3 % gegenüber November 2025",
       "firstSeenAt": "2026-12-23T12:20:13.661Z",
-      "lastSeenAt": "2026-12-23T12:20:13.661Z"
+      "lastSeenAt": "2026-12-24T12:29:22.787Z"
     }
   ]
 }
