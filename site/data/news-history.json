@@ -2,12 +2,6 @@
   "schemaVersion": 1,
   "items": [
     {
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_406_51.html",
-      "title": "Elektrischer Strom im Wert von 4,3 Milliarden Euro im 1. bis 3. Quartal 2026 exportiert",
-      "firstSeenAt": "2026-11-20T14:01:35.567Z",
-      "lastSeenAt": "2026-11-26T15:18:49.824Z"
-    },
-    {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_48_p002.html",
       "title": "98 % der Feuerwerk-Importe im Jahr 2025 kamen aus China",
       "firstSeenAt": "2026-11-24T15:54:19.705Z",
@@ -155,25 +149,25 @@
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
       "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
       "firstSeenAt": "2026-12-22T12:42:49.788Z",
-      "lastSeenAt": "2026-12-26T11:41:59.224Z"
+      "lastSeenAt": "2026-12-27T11:48:59.821Z"
     },
     {
       "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
       "title": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
       "firstSeenAt": "2026-12-22T12:42:49.788Z",
-      "lastSeenAt": "2026-12-26T11:41:59.224Z"
+      "lastSeenAt": "2026-12-27T11:48:59.821Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html",
       "title": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
       "firstSeenAt": "2026-12-23T12:20:13.661Z",
-      "lastSeenAt": "2026-12-26T11:41:59.224Z"
+      "lastSeenAt": "2026-12-27T11:48:59.821Z"
     },
     {
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
       "title": "Importpreise im November 2026: +11,3 % gegenüber November 2025",
       "firstSeenAt": "2026-12-23T12:20:13.661Z",
-      "lastSeenAt": "2026-12-26T11:41:59.224Z"
+      "lastSeenAt": "2026-12-27T11:48:59.821Z"
     }
   ]
 }
