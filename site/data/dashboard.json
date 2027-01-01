@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T13:08:15.852Z",
+  "generatedAt": "2027-01-01T13:40:53.564Z",
   "status": "degraded",
   "countries": {
     "eu": [
@@ -130,7 +130,7 @@
       "suffix": "%",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=B1GQ&unit=CLV_PCH_PRE&s_adj=SCA"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=B1GQ&unit=CLV_PCH_PRE&s_adj=SCA"
       },
       "peers": [
         {
@@ -193,7 +193,7 @@
       "suffix": "%",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_lp_ulc?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=RLPR_HW&unit=PCH_PRE&s_adj=SCA"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_lp_ulc?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=RLPR_HW&unit=PCH_PRE&s_adj=SCA"
       },
       "peers": [
         {
@@ -256,7 +256,7 @@
       "suffix": "",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_lp_ulc?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=NULC_HW&unit=I20&s_adj=SCA"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_lp_ulc?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=NULC_HW&unit=I20&s_adj=SCA"
       },
       "peers": [
         {
@@ -319,7 +319,7 @@
       "suffix": " €/kWh",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&currency=EUR&tax=X_TAX&unit=KWH&nrg_cons=MWH2000-19999&siec=E7000"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&currency=EUR&tax=X_TAX&unit=KWH&nrg_cons=MWH2000-19999&siec=E7000"
       },
       "peers": [
         {
@@ -382,7 +382,7 @@
       "suffix": " €/kWh",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_203?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&currency=EUR&tax=X_TAX&unit=KWH&nrg_cons=GJ100000-999999&siec=G3000"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_203?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&currency=EUR&tax=X_TAX&unit=KWH&nrg_cons=GJ100000-999999&siec=G3000"
       },
       "peers": [
         {
@@ -445,7 +445,7 @@
       "suffix": "",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=I21"
       },
       "peers": [
         {
@@ -508,7 +508,7 @@
       "suffix": "%",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&sex=T&age=TOTAL&unit=PC_ACT&s_adj=SA"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&sex=T&age=TOTAL&unit=PC_ACT&s_adj=SA"
       },
       "peers": [
         {
@@ -571,7 +571,7 @@
       "suffix": "% GDP",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=P51G&unit=PC_GDP"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&na_item=P51G&unit=PC_GDP"
       },
       "peers": [
         {
@@ -634,7 +634,7 @@
       "suffix": "% GDP",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&sectperf=TOTAL&unit=PC_GDP"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/rd_e_gerdtot?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&sectperf=TOTAL&unit=PC_GDP"
       },
       "peers": [
         {
@@ -697,7 +697,7 @@
       "suffix": "%",
       "source": {
         "name": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjanind?lang=en&sinceTimePeriod=2020&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&indic_de=OLDDEP1"
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjanind?lang=en&sinceTimePeriod=2021&geo=DE&geo=EU27_2020&geo=FR&geo=IT&geo=NL&geo=PL&indic_de=OLDDEP1"
       },
       "peers": [
         {
@@ -762,7 +762,7 @@
       "suffix": "%",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -837,7 +837,7 @@
       "suffix": " int$",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -912,7 +912,7 @@
       "suffix": "% GDP",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/NE.GDI.FTOT.ZS?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/NE.GDI.FTOT.ZS?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -987,7 +987,7 @@
       "suffix": "% GDP",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1062,7 +1062,7 @@
       "suffix": "% GDP",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1126,9 +1126,7 @@
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-manufacturing",
@@ -1139,7 +1137,7 @@
       "suffix": "% GDP",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/NV.IND.MANF.ZS?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/NV.IND.MANF.ZS?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1203,9 +1201,7 @@
           "direction": "neutral",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-high-tech-exports",
@@ -1216,7 +1212,7 @@
       "suffix": "%",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1280,9 +1276,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-working-age",
@@ -1293,7 +1287,7 @@
       "suffix": "%",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/SP.POP.1564.TO.ZS?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/SP.POP.1564.TO.ZS?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1357,9 +1351,7 @@
           "direction": "structural-higher",
           "noiseBand": 0.5
         }
-      },
-      "stale": true,
-      "staleReason": "This operation was aborted"
+      }
     },
     {
       "id": "global-old-age",
@@ -1370,7 +1362,7 @@
       "suffix": "%",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/SP.POP.DPND.OL?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/SP.POP.DPND.OL?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1445,7 +1437,7 @@
       "suffix": " /100",
       "source": {
         "name": "World Bank WDI",
-        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/IT.NET.BBND.P2?format=json&per_page=200&date=2018%3A2026"
+        "url": "https://api.worldbank.org/v2/country/DEU;EUU;FRA;ITA;NLD;POL;USA;CHN/indicator/IT.NET.BBND.P2?format=json&per_page=200&date=2019%3A2027"
       },
       "peers": [
         {
@@ -1584,42 +1576,42 @@
       "id": "eurostat",
       "name": "Eurostat EU panel",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-31T13:08:15.852Z",
+      "lastSuccessAt": "2027-01-01T13:40:53.564Z",
       "message": null
     },
     {
       "id": "world-bank",
       "name": "World Bank global panel",
-      "status": "stale",
-      "lastSuccessAt": "2026-12-31T13:08:15.852Z",
-      "message": "6/10 series refreshed. This operation was aborted This operation was aborted"
+      "status": "fresh",
+      "lastSuccessAt": "2027-01-01T13:40:53.564Z",
+      "message": null
     },
     {
       "id": "news-destatis",
       "name": "Destatis feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-31T13:08:15.852Z",
+      "lastSuccessAt": "2027-01-01T13:40:53.564Z",
       "message": null
     },
     {
       "id": "news-bundesbank",
       "name": "Deutsche Bundesbank feed",
-      "status": "fresh",
+      "status": "failed",
       "lastSuccessAt": "2026-12-31T13:08:15.852Z",
-      "message": null
+      "message": "Deutsche Bundesbank returned no valid feed items"
     },
     {
       "id": "news-bundesbank-press",
       "name": "Deutsche Bundesbank · Press feed",
-      "status": "fresh",
+      "status": "failed",
       "lastSuccessAt": "2026-12-31T13:08:15.852Z",
-      "message": null
+      "message": "Deutsche Bundesbank · Press returned no valid feed items"
     },
     {
       "id": "news-sap",
       "name": "SAP News feed",
       "status": "fresh",
-      "lastSuccessAt": "2026-12-31T13:08:15.852Z",
+      "lastSuccessAt": "2027-01-01T13:40:53.564Z",
       "message": null
     }
   ],
